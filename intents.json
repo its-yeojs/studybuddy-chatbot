@@ -1,0 +1,104 @@
+{
+  "intents": [
+    {
+      "tag": "goodbye",
+      "patterns": ["\\bbye\\b", "\\bgoodbye\\b", "\\bsee you\\b", "\\bexit\\b", "\\bquit\\b"],
+      "responses": ["Goodbye! Take care."]
+    },
+    {
+      "tag": "greeting",
+      "patterns": ["\\bh(i|ello|ey)\\b", "\\bhow are you\\b", "\\bwhat'?s up\\b"],
+      "responses": ["Hi there, how are you feeling?"]
+    },
+    {
+      "tag": "stress",
+      "patterns": ["\\bstress\\b", "\\banxi\\b", "\\bcan'?t cope\\b", "\\btoo much work\\b"],
+      "responses": ["That sounds stressful. Would you like help narrowing things down, or would you prefer to take a short break?\n\nOptions: narrow / break"]
+    },
+    {
+      "tag": "stress_break",
+      "patterns": [],
+      "responses": ["That's okay. Even a short pause can help your body calm down. Try stretching or getting some water.\n\nDid that help?"]
+    },
+    {
+      "tag": "stress_narrow",
+      "patterns": [],
+      "responses": ["Are you feeling more mentally tired, or overwhelmed by how much there is to do?\n\nOptions: tired / overwhelmed"]
+    },
+    {
+      "tag": "stress_tired",
+      "patterns": [],
+      "responses": ["When your mind feels tired, resting a bit can help you think more clearly later.\n\nDid that help?"]
+    },
+    {
+      "tag": "stress_overwhelmed",
+      "patterns": [],
+      "responses": ["When everything feels like too much, focusing on just one small task can reduce the pressure.\n\nDid that help?"]
+    },
+    {
+      "tag": "tired",
+      "patterns": ["\\bexhaust\\b", "\\bsleepi\\b", "\\bburnt out\\b", "\\bno energ\\b", "\\btire\\b"],
+      "responses": ["That sounds exhausting. Would you like to rest for a bit, or try something light to recharge?\n\nOptions: rest / recharge"]
+    },
+    {
+      "tag": "tired_rest",
+      "patterns": [],
+      "responses": ["Rest is important. Even stepping away or closing your eyes for a few minutes can help.\n\nDid that help?"]
+    },
+    {
+      "tag": "tired_recharge",
+      "patterns": [],
+      "responses": ["Something light like stretching, fresh air, or a glass of water can help boost your energy.\n\nDid that help?"]
+    },
+    {
+      "tag": "sad",
+      "patterns": ["\\bsad\\b", "\\bunmotiv\\b", "\\bunhapp\\b", "\\bfeel down\\b", "\\bnot confid\\b", "\\bfeel lost\\b"],
+      "responses": ["I'm sorry you're feeling this way. Would you like a bit of encouragement, or would you prefer a gentle distraction?\n\nOptions: encouragement / distraction"]
+    },
+    {
+      "tag": "sad_encouragement",
+      "patterns": [],
+      "responses": ["Even on hard days, showing up counts. Small steps still matter, even if they feel slow.\n\nDid that help?"]
+    },
+    {
+      "tag": "sad_distraction",
+      "patterns": [],
+      "responses": ["Doing something simple you enjoy can help your mind rest. You could listen to music, take a short walk, or watch something light.\n\nDid that help?"]
+    },
+    {
+      "tag": "happy",
+      "patterns": ["\\bhappi\\b", "\\bglad\\b", "\\bexcit\\b", "\\bfeel good\\b", "\\bgreat\\b", "\\bbetter\\b"],
+      "responses": ["That's great to hear! Would you like to carry this feeling forward, or just enjoy it for now?\n\nOptions: carry / enjoy"]
+    },
+    {
+      "tag": "happy_enjoy",
+      "patterns": [],
+      "responses": ["That's completely fine. Enjoying the moment without analysing it can feel refreshing.\n\nDid that help?"]
+    },
+    {
+      "tag": "happy_carry",
+      "patterns": [],
+      "responses": ["When you feel good, noticing one small thing that contributed to it can help you return to this feeling later.\n\nDid that help?"]
+    },
+    {
+      "tag": "conclusion_yes",
+      "patterns": ["\\byes\\b", "\\byeah\\b", "\\byep\\b"],
+      "responses": ["I'm glad I could help. I'm here if you want to talk more about how you're feeling."]
+    },
+    {
+      "tag": "conclusion_maybe",
+      "patterns": ["\\bmaybe\\b", "\\bnot sure\\b"],
+      "responses": ["That's okay. Sometimes it takes time. We can try something else whenever you're ready."]
+    },
+    {
+      "tag": "conclusion_no",
+      "patterns": ["\\bno\\b", "\\bnot realli\\b", "\\bnope\\b"],
+      "responses": ["I'm sorry that didn't help. If you want, you can share what's on your mind, and I'll listen."]
+    },
+    {
+      "tag": "passive_listening",
+      "patterns": [],
+      "responses": ["That sounds like a lot to carry. It's understandable to feel this way, and moments like this don't last forever.\n\nDid it help to share?"]
+    }
+  ]
+}
